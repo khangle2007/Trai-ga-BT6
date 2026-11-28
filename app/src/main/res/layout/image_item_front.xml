@@ -21,8 +21,8 @@
 
         <ImageView
             android:id="@+id/imgAlbum"
-            android:layout_width="240dp"
-            android:layout_height="360dp"
+            android:layout_width="280dp"
+            android:layout_height="420dp"
             android:background="#434343"
             android:scaleType="fitCenter"
             app:layout_constraintEnd_toEndOf="parent"
