@@ -121,60 +121,48 @@
   },
   {
     "id": 21,
-    "imageUrl": "https://images.unsplash.com/photo-1500530850857-5c7e5a6e8a5b?w=800",
-    "date": "13/01/2026",
-    "description": "Khung cảnh thiên nhiên rộng mở với những gam màu dịu nhẹ của đất trời. Những vùng đất hoang sơ thường là nơi con người có thể quan sát rõ sự thay đổi của cảnh quan theo ánh sáng và thời tiết. Mỗi chi tiết nhỏ như màu cỏ, hình dáng đám mây hay bóng núi đều góp phần tạo nên vẻ đẹp riêng của bức tranh thiên nhiên."
-  },
-  {
-    "id": 22,
     "imageUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800",
     "date": "21/01/2026",
     "description": "Một vùng sa mạc rộng lớn với những đồi cát nối tiếp nhau đến tận chân trời. Gió liên tục làm thay đổi hình dạng bề mặt cát, tạo nên những đường cong tự nhiên độc đáo. Dù có điều kiện sống khắc nghiệt, sa mạc vẫn là nơi tồn tại của nhiều loài thực vật và động vật có khả năng thích nghi đặc biệt."
   },
   {
-    "id": 23,
+    "id": 22,
     "imageUrl": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800",
     "date": "29/01/2026",
     "description": "Con đường trải dài giữa một vùng cảnh quan thiên nhiên rộng lớn. Những cung đường vắng vẻ thường tạo cảm giác tự do và thôi thúc con người khám phá những vùng đất mới. Trong lịch sử, đường sá luôn đóng vai trò quan trọng trong việc kết nối các cộng đồng, thúc đẩy giao thương và giao lưu văn hóa."
   },
   {
-    "id": 24,
+    "id": 23,
     "imageUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800",
     "date": "06/02/2026",
     "description": "Một ngọn núi nổi bật dưới bầu trời đêm đầy sao. Khi ánh sáng nhân tạo giảm đi, con người có thể quan sát được nhiều thiên thể hơn trên bầu trời. Các ngôi sao mà chúng ta nhìn thấy thực chất nằm ở những khoảng cách vô cùng lớn. Ánh sáng từ chúng có thể đã bắt đầu hành trình đến Trái Đất từ rất lâu trước khi chúng ta quan sát được."
   },
   {
-    "id": 25,
+    "id": 24,
     "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800",
     "date": "14/02/2026",
     "description": "Mặt biển rộng lớn với những lớp sóng nối tiếp nhau. Đại dương không chỉ chứa đựng nguồn tài nguyên phong phú mà còn góp phần điều chỉnh nhiệt độ và lượng mưa trên toàn cầu. Những dòng hải lưu vận chuyển nhiệt đi khắp hành tinh, tạo ảnh hưởng trực tiếp đến khí hậu của nhiều khu vực."
   },
   {
-    "id": 26,
-    "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76e3?w=800",
-    "date": "22/02/2026",
-    "description": "Không gian rừng xanh với những thân cây cao vươn lên phía trên, tạo thành một mái vòm tự nhiên. Tầng tán rừng là nơi sinh sống và kiếm ăn của nhiều loài chim, côn trùng và động vật nhỏ. Rừng còn giúp giữ đất, hạn chế xói mòn và duy trì nguồn nước cho các khu vực xung quanh."
-  },
-  {
-    "id": 27,
+    "id": 25,
     "imageUrl": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800",
     "date": "02/03/2026",
     "description": "Cảnh quan thiên nhiên trải dài với những vùng đất nối tiếp nhau dưới ánh sáng ban ngày. Những chuyến đi đến các vùng đất mới giúp con người tiếp xúc với những môi trường sống và nền văn hóa khác nhau. Mỗi vùng địa lý đều có những đặc điểm riêng được hình thành qua lịch sử tự nhiên và hoạt động của con người."
   },
   {
-    "id": 28,
+    "id": 26,
     "imageUrl": "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800",
     "date": "10/03/2026",
     "description": "Động vật hoang dã xuất hiện giữa môi trường sống tự nhiên của chúng. Mỗi loài đều có vai trò riêng trong chuỗi thức ăn và sự cân bằng của hệ sinh thái. Khi môi trường sống bị thu hẹp bởi hoạt động của con người, nhiều loài động vật phải đối mặt với nguy cơ suy giảm số lượng. Bảo vệ rừng cũng chính là bảo vệ nơi sinh sống của chúng."
   },
   {
-    "id": 29,
+    "id": 27,
     "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800",
     "date": "18/03/2026",
     "description": "Mặt hồ yên tĩnh nằm giữa những ngọn núi, tạo nên khung cảnh hài hòa giữa nước và đất liền. Hồ tự nhiên có thể đóng vai trò như một nguồn dự trữ nước ngọt quan trọng. Ngoài giá trị sinh thái, những hồ nước còn mang ý nghĩa lớn đối với đời sống, văn hóa và hoạt động du lịch của nhiều cộng đồng."
   },
   {
-    "id": 30,
+    "id": 28,
     "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
     "date": "26/03/2026",
     "description": "Bờ biển trải dài dưới ánh sáng tự nhiên, nơi những con sóng nhẹ nhàng chạm vào bãi cát. Vùng ven biển là nơi giao thoa giữa hệ sinh thái trên cạn và dưới nước, tạo nên môi trường sống đa dạng. Tuy nhiên, xói mòn bờ biển, ô nhiễm và biến đổi khí hậu đang đặt ra nhiều thách thức đối với những khu vực này."
